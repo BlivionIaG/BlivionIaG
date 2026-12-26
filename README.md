@@ -1,6 +1,6 @@
 ### Hi, I'm BlivionIaG 👋
 
-I make local LLM inference fast on hardware people gave up on. Most of my time goes into **AMD RDNA2 (gfx1030)**, especially the Radeon PRO V620 (HIP kernels, low-bit quantization, vLLM serving, drivers and tuning), and reviving the **NVIDIA Jetson AGX Xavier (Volta `sm_72`)** with mainline Linux 7.x, CUDA 12.6/13, and an open-source Rust GPU driver. I also maintain the **[opengfx1030](https://github.com/opengfx1030)** fork of vLLM and the community wiki around it.
+I make local LLM inference fast on hardware people gave up on. Most of my time goes into **AMD RDNA2 (gfx1030)**, especially the Radeon PRO V620 (HIP kernels, low-bit quantization, vLLM serving, drivers and tuning). I also maintain the **[opengfx1030](https://github.com/opengfx1030)** fork of vLLM and the community wiki around it.
 
 ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
